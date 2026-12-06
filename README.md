@@ -1,6 +1,5 @@
 # Personal website
-[https://sai-aneesh.github.io](https://sai-aneesh.github.io)
 
-Credits to [Xuxin Cheng](https://chengxuxin.github.io); [Leonid Keselman](https://leonidk.com); [Jon Barron](https://jonbarron.info)
-- [ ] TODO: Use Jekyll 4.0 manual ordering feature (not supported by github pages yet).
+[https://lakshmikanth-nageswar.github.io](https://lakshmikanth-nageswar.github.io)
 
+Built with Jekyll and hosted on GitHub Pages. Template adapted from [Jon Barron](https://jonbarron.info), [Xuxin Cheng](https://chengxuxin.github.io) and [Leonid Keselman](https://leonidk.com).
