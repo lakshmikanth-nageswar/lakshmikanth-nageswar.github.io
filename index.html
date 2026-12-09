@@ -164,7 +164,8 @@ title: Lakshmikanth Nageswar
       <td class="entry-text">
         <h3>Spatio-Relational Reasoning and Memory for Embodied Planning with VLMs</h3><br>
         <b>Lakshmikanth Nageswar*</b>, Ahan Panda*, Rushikesh Jadhav, Ravi Prakash<br>
-        <em>Preliminary work accepted at the AAAI 2027 Workshop on Geometric &amp; Spatial Reasoning in Vision-Language Models (GSR-VLM)</em>
+        <em>Preliminary work accepted at the AAAI 2027 Workshop on Geometric &amp; Spatial Reasoning in Vision-Language Models (GSR-VLM)</em><br>
+        [<a href="docs/papers/spatio_relational_reasoning_vlm.pdf">PDF</a>]
         <p>
           Compresses VGGT-&Omega; geometry, visual embeddings and relative poses into 32 tokens for a frozen
           Qwen3-VL-8B, raising MindCube spatial reasoning accuracy from 33.6% to 70.6% without fine-tuning
@@ -178,7 +179,8 @@ title: Lakshmikanth Nageswar
       <td class="entry-text">
         <h3>DemoGLUE: Repairing Suboptimal Demonstrations with Counterfactuals Rendered from a Scene Splat</h3><br>
         <b>Lakshmikanth Nageswar</b>, Ahan Panda, Rushikesh Jadhav, Ravi Prakash<br>
-        <em>In final preparation for submission to a top robotics journal</em>
+        <em>In final preparation for submission to a top robotics journal</em><br>
+        [PDF coming soon]
         <p>
           Flags suboptimal time steps in multi-operator demonstrations with a graded contrastive loss, then
           regenerates that motion and renders matching wrist views from a 3D Gaussian splat of the scene, so
@@ -193,7 +195,8 @@ title: Lakshmikanth Nageswar
       <td class="entry-text">
         <h3>uSTEPS: Uncertainty-Aware Simultaneous Trajectory Estimation, Prediction, and Safe Planning in Dynamic Environments</h3><br>
         Mritunjoy Halder*, <b>Lakshmikanth Nageswar*</b>, Ravi Prakash<br>
-        <em>In final preparation for submission to a top robotics journal</em>
+        <em>In final preparation for submission to a top robotics journal</em><br>
+        [PDF coming soon]
         <p>
           A directed factor graph for joint state estimation, obstacle prediction and trajectory planning,
           with collision-cone CBFs enforced as hard constraints under covariance-based uncertainty margins.
@@ -207,12 +210,27 @@ title: Lakshmikanth Nageswar
       <td class="entry-text">
         <h3>CHORUS: Curating Imperfect Demonstrations by Coordinate-wise Consensus</h3><br>
         Rushikesh Jadhav, Ahan Panda, <b>Lakshmikanth Nageswar</b>, Shreyas Kumar, Ravi Prakash<br>
-        <em>Under review at a top robotics conference</em>
+        <em>Under review at a top robotics conference</em><br>
+        [<a href="docs/papers/chorus.pdf">PDF</a>]
         <p>
           Aligns demonstrations by task progress with dynamic time warping, then repairs each one against the
           others: an action coordinate that disagrees with the consensus (median) is pulled towards it, while
           coordinates the data supports keep their recorded value. Evaluated on real manipulation and
           navigation robots and in simulation.
+        </p>
+      </td>
+    </tr>
+
+    <tr class="entry">
+      <td class="entry-media"><div class="media"><img src="images/publications/oai_overview.png" alt="Overview of Operator-Aware Inversion: a noise policy steers a frozen generative policy, and human corrections are inverted into noise targets with a calibrated operator model"></div></td>
+      <td class="entry-text">
+        <h3>Corrections Are Evidence, Not Targets: Operator-Aware Inversion for Adapting Frozen Generative Robot Policies</h3><br>
+        Rushikesh Jadhav, Sahil Bobade, Sudharsan Viswanathan, Saurabh Vidyarthi, <b>Lakshmikanth Nageswar</b>, Ahan Panda, Ravi Prakash<br>
+        <em>Preliminary work accepted at the CoRL 2026 LfC Workshop</em><br>
+        [<a href="docs/papers/operator_aware_inversion.pdf">PDF</a>]
+        <p>
+          Adapts frozen generative robot policies from human corrections by treating each correction as
+          evidence about the intended action, modelling the operator's lag, bias and noise, rather than as an exact target.
         </p>
       </td>
     </tr>
