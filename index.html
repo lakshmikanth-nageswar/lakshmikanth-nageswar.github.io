@@ -38,8 +38,8 @@ title: Lakshmikanth Nageswar
           perceive, reason and plan reliably in unstructured environments and adapt from limited experience.
         </p>
         <p>
-          <b>Research Interests:</b> Robot Learning, Uncertainty-Aware Autonomy, State Estimation &amp; SLAM,
-          Aerial &amp; Space Robotics
+          <b>Research Interests:</b> Robot Learning, Navigation in Unstructured Environments,
+          Multi-modal Perception &amp; Estimation
         </p>
         <p class="links">
           <a href="#" id="email-link">Email</a> &nbsp;/&nbsp;
@@ -113,9 +113,10 @@ title: Lakshmikanth Nageswar
         <em>Master's Thesis, Sep 2025 – Apr 2026</em><br>
         [<a href="docs/reports/rio_reloc_report.pdf">PDF</a>]
         <p>
-          A 15-state error-state EKF with RANSAC-filtered Doppler updates, combined with visual revisits
-          retrieved via DINOv2–VLAD (AnyLoc) and metric loop closures from three-view SfM in a robust SE(3)
-          factor graph (GTSAM/iSAM2). On six real UAV forest flights (0.19–0.78 km), it lowers absolute
+          An error-state EKF for radar-inertial odometry fusing IMU and per-target radar Doppler, corrected
+          online by visual loop closures: DINOv2–VLAD (AnyLoc) retrieval with an adaptive similarity threshold,
+          LoFTR and essential-matrix RANSAC with metric scale from three-view SfM, and a robust GTSAM/iSAM2
+          pose graph. On six real UAV forest flights (0.19–0.78 km), it lowers absolute
           position error on every flight, from a mean of 4.39 m to 1.59 m, and cuts vertical error by up to 84%.
         </p>
       </td>
@@ -186,7 +187,8 @@ title: Lakshmikanth Nageswar
           Flags suboptimal time steps in multi-operator demonstrations with a graded contrastive loss, then
           regenerates that motion and renders matching wrist views from a 3D Gaussian splat of the scene, so
           every demonstration is kept. Raises Diffusion Policy success on robomimic Can from 72.9% to 80.0%
-          with 40 demonstrations.
+          with 40 demonstrations; also evaluated on Square, Transport, and real-world peg insertion and
+          three-cube stacking with NERO arms.
         </p>
       </td>
     </tr>
@@ -259,7 +261,7 @@ title: Lakshmikanth Nageswar
       <td class="entry-media"><div class="media logo-card"><img src="images/logos/iit_kharagpur.png" alt="IIT Kharagpur logo"></div></td>
       <td class="entry-text">
         <h3>Autonomous Agricultural Rover</h3><br>
-        <em>IIT Kharagpur General Championship · Feb – Mar 2024</em>
+        <em>IIT Kharagpur Institute Level Competition · Feb – Mar 2024</em>
         <p>
           Led the software for an agricultural rover: multi-waypoint navigation with ArduPilot on a Pixhawk,
           and YOLOv8 weed detection on a Jetson Nano with vision-based PD control.
